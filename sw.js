@@ -1,4 +1,4 @@
-const CACHE_NAME = 'brewing-academy-shell-v2';
+const CACHE_NAME = 'brewing-academy-integrated-v4';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png', './icon-192.png', './icon-512.png', './icon-512-maskable.png'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
