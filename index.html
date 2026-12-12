@@ -85,6 +85,22 @@ button,.btn,.nav button,.module-card button,.csp-track{min-height:44px}
 }
 @media(min-width:761px) and (max-width:1024px){.shell{grid-template-columns:210px minmax(0,1fr)}.sidebar{padding:20px 13px}.content{padding:26px 22px}.topbar{padding:0 22px}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* iOS Safari navigation fix: override legacy tablet/mobile horizontal nav rules */
+@media (max-width: 900px){
+  .shell{display:block;min-height:100vh;min-height:100dvh}
+  .sidebar{position:fixed!important;z-index:100;left:0;top:0;bottom:0;width:min(82vw,320px);max-width:320px;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;padding:calc(18px + env(safe-area-inset-top)) 16px calc(18px + env(safe-area-inset-bottom));transform:translateX(-105%);transition:transform .22s ease;box-shadow:12px 0 32px #0003}
+  body.nav-open .sidebar{transform:translateX(0)}
+  .brand{padding:4px 10px 18px;border-bottom:1px solid #34443b}
+  .brand p,.side-foot{display:block}
+  .side-foot{margin-top:auto}
+  .nav{display:grid!important;grid-auto-flow:row;grid-template-columns:minmax(0,1fr);gap:4px;padding-top:14px;overflow:visible}
+  .nav button{display:flex;width:100%;min-width:0;white-space:normal;text-align:left;padding:12px 13px;font-size:14px}
+  .nav .ico{flex:0 0 19px}
+  body.nav-open:after{content:"";position:fixed;inset:0;background:#10181388;z-index:90}
+  .topbar{position:sticky;top:0;z-index:80}
+}
+
 </style>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
