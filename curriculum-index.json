@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "intro-foundation-01",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Foundation",
+    "num": 1,
+    "title": "커피의 기원과 세계적 확산"
+  },
+  {
+    "id": "intro-foundation-02",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Foundation",
+    "num": 2,
+    "title": "커피 식물과 주요 상업 종"
+  },
+  {
+    "id": "intro-foundation-03",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Foundation",
+    "num": 3,
+    "title": "커피 체리와 생두의 구조"
+  },
+  {
+    "id": "intro-foundation-04",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Foundation",
+    "num": 4,
+    "title": "커피 생산국과 재배 환경"
+  },
+  {
+    "id": "intro-foundation-05",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Foundation",
+    "num": 5,
+    "title": "수확과 생산 단계의 이해"
+  },
+  {
+    "id": "intro-foundation-06",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Foundation",
+    "num": 6,
+    "title": "생두 가공 방식의 큰 흐름"
+  },
+  {
+    "id": "intro-foundation-07",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Foundation",
+    "num": 7,
+    "title": "생두에서 로스팅 원두까지"
+  },
+  {
+    "id": "intro-foundation-08",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Foundation",
+    "num": 8,
+    "title": "커피 로스팅의 목적과 변화"
+  },
+  {
+    "id": "intro-foundation-09",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Foundation",
+    "num": 9,
+    "title": "브루잉과 에스프레소의 기초"
+  },
+  {
+    "id": "intro-foundation-10",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Foundation",
+    "num": 10,
+    "title": "커피 품질과 가치의 기본 구조"
+  },
+  {
+    "id": "intro-intermediate-01",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Intermediate",
+    "num": 1,
+    "title": "커피 가치사슬과 산업 참여자"
+  },
+  {
+    "id": "intro-intermediate-02",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Intermediate",
+    "num": 2,
+    "title": "산지·품종·가공 정보 읽기"
+  },
+  {
+    "id": "intro-intermediate-03",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Intermediate",
+    "num": 3,
+    "title": "생산 환경과 품질 형성 요인"
+  },
+  {
+    "id": "intro-intermediate-04",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Intermediate",
+    "num": 4,
+    "title": "수확 후 처리와 품질 관리"
+  },
+  {
+    "id": "intro-intermediate-05",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Intermediate",
+    "num": 5,
+    "title": "생두 거래와 품질 명세"
+  },
+  {
+    "id": "intro-intermediate-06",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Intermediate",
+    "num": 6,
+    "title": "로스팅·브루잉의 연결 구조"
+  },
+  {
+    "id": "intro-intermediate-07",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Intermediate",
+    "num": 7,
+    "title": "센서리 평가와 품질 언어"
+  },
+  {
+    "id": "intro-intermediate-08",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Intermediate",
+    "num": 8,
+    "title": "커피 추적성과 정보 신뢰도"
+  },
+  {
+    "id": "intro-intermediate-09",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Intermediate",
+    "num": 9,
+    "title": "지속가능성과 생산 리스크"
+  },
+  {
+    "id": "intro-intermediate-10",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Intermediate",
+    "num": 10,
+    "title": "커피 품질 사례 통합 분석"
+  },
+  {
+    "id": "intro-professional-01",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Professional",
+    "num": 1,
+    "title": "글로벌 커피 산업의 구조 분석"
+  },
+  {
+    "id": "intro-professional-02",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Professional",
+    "num": 2,
+    "title": "커피 가치 형성의 복합 요인"
+  },
+  {
+    "id": "intro-professional-03",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Professional",
+    "num": 3,
+    "title": "생산·유통 공급망 리스크"
+  },
+  {
+    "id": "intro-professional-04",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Professional",
+    "num": 4,
+    "title": "품질 데이터의 출처와 검증"
+  },
+  {
+    "id": "intro-professional-05",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Professional",
+    "num": 5,
+    "title": "산지 정보와 품질 주장 평가"
+  },
+  {
+    "id": "intro-professional-06",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Professional",
+    "num": 6,
+    "title": "품질 평가 체계의 비교와 적용"
+  },
+  {
+    "id": "intro-professional-07",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Professional",
+    "num": 7,
+    "title": "지속가능성 주장 비판적 해석"
+  },
+  {
+    "id": "intro-professional-08",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Professional",
+    "num": 8,
+    "title": "시장 변화와 생산자 영향"
+  },
+  {
+    "id": "intro-professional-09",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Professional",
+    "num": 9,
+    "title": "전문 분야 간 의사결정 연결"
+  },
+  {
+    "id": "intro-professional-10",
+    "subject": "intro",
+    "subjectName": "Introduction to Coffee",
+    "subjectDesc": "커피 산업과 전문 분야를 연결하는 공통 기초",
+    "level": "Professional",
+    "num": 10,
+    "title": "커피 산업 사례 연구 프로젝트"
+  },
+  {
+    "id": "barista-foundation-01",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Foundation",
+    "num": 1,
+    "title": "에스프레소 장비의 구성과 기능"
+  },
+  {
+    "id": "barista-foundation-02",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Foundation",
+    "num": 2,
+    "title": "그라인더와 도징의 기본"
+  },
+  {
+    "id": "barista-foundation-03",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Foundation",
+    "num": 3,
+    "title": "분배·탬핑과 퍽 준비"
+  },
+  {
+    "id": "barista-foundation-04",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Foundation",
+    "num": 4,
+    "title": "에스프레소 추출의 기본 원리"
+  },
+  {
+    "id": "barista-foundation-05",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Foundation",
+    "num": 5,
+    "title": "레시피와 음료 구성"
+  },
+  {
+    "id": "barista-foundation-06",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Foundation",
+    "num": 6,
+    "title": "우유의 성분과 기본 특성"
+  },
+  {
+    "id": "barista-foundation-07",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Foundation",
+    "num": 7,
+    "title": "스티밍과 거품 형성의 기초"
+  },
+  {
+    "id": "barista-foundation-08",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Foundation",
+    "num": 8,
+    "title": "기본 음료 제조와 품질 기준"
+  },
+  {
+    "id": "barista-foundation-09",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Foundation",
+    "num": 9,
+    "title": "작업 공간·위생·안전"
+  },
+  {
+    "id": "barista-foundation-10",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Foundation",
+    "num": 10,
+    "title": "서비스와 일관된 작업 흐름"
+  },
+  {
+    "id": "barista-intermediate-01",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Intermediate",
+    "num": 1,
+    "title": "에스프레소 퍽 내부의 물 흐름"
+  },
+  {
+    "id": "barista-intermediate-02",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Intermediate",
+    "num": 2,
+    "title": "분쇄 분포와 추출 편차"
+  },
+  {
+    "id": "barista-intermediate-03",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Intermediate",
+    "num": 3,
+    "title": "도징·분배·탬핑의 상호작용"
+  },
+  {
+    "id": "barista-intermediate-04",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Intermediate",
+    "num": 4,
+    "title": "머신 열 안정성과 추출 일관성"
+  },
+  {
+    "id": "barista-intermediate-05",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Intermediate",
+    "num": 5,
+    "title": "압력·유량과 추출의 관계"
+  },
+  {
+    "id": "barista-intermediate-06",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Intermediate",
+    "num": 6,
+    "title": "우유 단백질과 거품 안정성"
+  },
+  {
+    "id": "barista-intermediate-07",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Intermediate",
+    "num": 7,
+    "title": "우유 온도와 질감 관리"
+  },
+  {
+    "id": "barista-intermediate-08",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Intermediate",
+    "num": 8,
+    "title": "음료 품질의 감각적 진단"
+  },
+  {
+    "id": "barista-intermediate-09",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Intermediate",
+    "num": 9,
+    "title": "작업 효율과 서비스 운영"
+  },
+  {
+    "id": "barista-intermediate-10",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Intermediate",
+    "num": 10,
+    "title": "에스프레소 문제 해결 사례"
+  },
+  {
+    "id": "barista-professional-01",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Professional",
+    "num": 1,
+    "title": "에스프레소 시스템의 종합 진단"
+  },
+  {
+    "id": "barista-professional-02",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Professional",
+    "num": 2,
+    "title": "장비 성능과 측정 데이터 해석"
+  },
+  {
+    "id": "barista-professional-03",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Professional",
+    "num": 3,
+    "title": "레시피 개발과 검증 절차"
+  },
+  {
+    "id": "barista-professional-04",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Professional",
+    "num": 4,
+    "title": "추출 균일성과 재현성 관리"
+  },
+  {
+    "id": "barista-professional-05",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Professional",
+    "num": 5,
+    "title": "그라인더·머신 유지관리 체계"
+  },
+  {
+    "id": "barista-professional-06",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Professional",
+    "num": 6,
+    "title": "우유 품질과 음료 표준화"
+  },
+  {
+    "id": "barista-professional-07",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Professional",
+    "num": 7,
+    "title": "메뉴 개발과 감각적 일관성"
+  },
+  {
+    "id": "barista-professional-08",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Professional",
+    "num": 8,
+    "title": "바 운영의 품질관리 시스템"
+  },
+  {
+    "id": "barista-professional-09",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Professional",
+    "num": 9,
+    "title": "교육·코칭과 역량 평가"
+  },
+  {
+    "id": "barista-professional-10",
+    "subject": "barista",
+    "subjectName": "Barista Skills",
+    "subjectDesc": "에스프레소 시스템과 바리스타 작업 전문성",
+    "level": "Professional",
+    "num": 10,
+    "title": "전문 바 운영 사례 연구"
+  },
+  {
+    "id": "brewing-foundation-01",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Foundation",
+    "num": 1,
+    "title": "브루잉의 정의와 추출 시스템"
+  },
+  {
+    "id": "brewing-foundation-02",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Foundation",
+    "num": 2,
+    "title": "커피 입자의 구조와 추출 잠재력"
+  },
+  {
+    "id": "brewing-foundation-03",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Foundation",
+    "num": 3,
+    "title": "분쇄 원리와 입도분포의 기초"
+  },
+  {
+    "id": "brewing-foundation-04",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Foundation",
+    "num": 4,
+    "title": "물의 성질과 브루잉 워터"
+  },
+  {
+    "id": "brewing-foundation-05",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Foundation",
+    "num": 5,
+    "title": "침지식·투과식 추출 방식"
+  },
+  {
+    "id": "brewing-foundation-06",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Foundation",
+    "num": 6,
+    "title": "브루잉 장비와 필터의 구조"
+  },
+  {
+    "id": "brewing-foundation-07",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Foundation",
+    "num": 7,
+    "title": "레시피와 주요 추출 변수"
+  },
+  {
+    "id": "brewing-foundation-08",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Foundation",
+    "num": 8,
+    "title": "추출 과정에서 일어나는 물질 이동"
+  },
+  {
+    "id": "brewing-foundation-09",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Foundation",
+    "num": 9,
+    "title": "농도·추출수율·음료의 관계"
+  },
+  {
+    "id": "brewing-foundation-10",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Foundation",
+    "num": 10,
+    "title": "추출 결과 평가와 기본 문제 해결"
+  },
+  {
+    "id": "brewing-intermediate-01",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Intermediate",
+    "num": 1,
+    "title": "용해·확산·대류의 추출 역할"
+  },
+  {
+    "id": "brewing-intermediate-02",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Intermediate",
+    "num": 2,
+    "title": "커피층의 공극과 투과 특성"
+  },
+  {
+    "id": "brewing-intermediate-03",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Intermediate",
+    "num": 3,
+    "title": "입도분포·미분과 유동 변화"
+  },
+  {
+    "id": "brewing-intermediate-04",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Intermediate",
+    "num": 4,
+    "title": "물의 경도·알칼리도·이온 조성"
+  },
+  {
+    "id": "brewing-intermediate-05",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Intermediate",
+    "num": 5,
+    "title": "필터 재질과 입자 보유 특성"
+  },
+  {
+    "id": "brewing-intermediate-06",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Intermediate",
+    "num": 6,
+    "title": "푸어링·교반·유량의 상호작용"
+  },
+  {
+    "id": "brewing-intermediate-07",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Intermediate",
+    "num": 7,
+    "title": "추출 시간과 농도 변화 해석"
+  },
+  {
+    "id": "brewing-intermediate-08",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Intermediate",
+    "num": 8,
+    "title": "불균일 추출과 채널링의 이해"
+  },
+  {
+    "id": "brewing-intermediate-09",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Intermediate",
+    "num": 9,
+    "title": "TDS·EY 측정과 데이터 해석"
+  },
+  {
+    "id": "brewing-intermediate-10",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Intermediate",
+    "num": 10,
+    "title": "브루잉 변수 비교 실험 설계"
+  },
+  {
+    "id": "brewing-professional-01",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Professional",
+    "num": 1,
+    "title": "추출 시스템의 통합 모델 이해"
+  },
+  {
+    "id": "brewing-professional-02",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Professional",
+    "num": 2,
+    "title": "커피층 내 유동과 물질전달 해석"
+  },
+  {
+    "id": "brewing-professional-03",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Professional",
+    "num": 3,
+    "title": "분쇄 특성과 추출 균일성 진단"
+  },
+  {
+    "id": "brewing-professional-04",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Professional",
+    "num": 4,
+    "title": "브루잉 워터 조제와 품질 검증"
+  },
+  {
+    "id": "brewing-professional-05",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Professional",
+    "num": 5,
+    "title": "장비·필터·레시피 상호작용 분석"
+  },
+  {
+    "id": "brewing-professional-06",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Professional",
+    "num": 6,
+    "title": "실험 설계와 변수 통제 전략"
+  },
+  {
+    "id": "brewing-professional-07",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Professional",
+    "num": 7,
+    "title": "측정 오차와 데이터 신뢰도 평가"
+  },
+  {
+    "id": "brewing-professional-08",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Professional",
+    "num": 8,
+    "title": "추출 결과의 감각·기기 데이터 통합"
+  },
+  {
+    "id": "brewing-professional-09",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Professional",
+    "num": 9,
+    "title": "브루잉 공정 최적화와 재현성"
+  },
+  {
+    "id": "brewing-professional-10",
+    "subject": "brewing",
+    "subjectName": "Brewing",
+    "subjectDesc": "물질 이동과 추출 시스템을 이해하는 핵심 전문 분야",
+    "level": "Professional",
+    "num": 10,
+    "title": "전문 브루잉 시스템 사례 연구"
+  },
+  {
+    "id": "green-foundation-01",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Foundation",
+    "num": 1,
+    "title": "커피 식물학과 생육 주기"
+  },
+  {
+    "id": "green-foundation-02",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Foundation",
+    "num": 2,
+    "title": "아라비카·카네포라와 주요 종"
+  },
+  {
+    "id": "green-foundation-03",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Foundation",
+    "num": 3,
+    "title": "품종·계통과 유전적 다양성"
+  },
+  {
+    "id": "green-foundation-04",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Foundation",
+    "num": 4,
+    "title": "재배 환경과 산지의 기초"
+  },
+  {
+    "id": "green-foundation-05",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Foundation",
+    "num": 5,
+    "title": "커피 꽃·체리·종자의 발달"
+  },
+  {
+    "id": "green-foundation-06",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Foundation",
+    "num": 6,
+    "title": "수확 성숙도와 수확 방식"
+  },
+  {
+    "id": "green-foundation-07",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Foundation",
+    "num": 7,
+    "title": "워시드·내추럴·허니 가공"
+  },
+  {
+    "id": "green-foundation-08",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Foundation",
+    "num": 8,
+    "title": "건조와 생두 보관의 기초"
+  },
+  {
+    "id": "green-foundation-09",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Foundation",
+    "num": 9,
+    "title": "생두 결점과 기본 선별"
+  },
+  {
+    "id": "green-foundation-10",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Foundation",
+    "num": 10,
+    "title": "생두 품질 정보와 로트 추적"
+  },
+  {
+    "id": "green-intermediate-01",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Intermediate",
+    "num": 1,
+    "title": "유전형·환경과 표현형의 관계"
+  },
+  {
+    "id": "green-intermediate-02",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Intermediate",
+    "num": 2,
+    "title": "토양·기후·미기후의 상호작용"
+  },
+  {
+    "id": "green-intermediate-03",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Intermediate",
+    "num": 3,
+    "title": "재배 관리와 생산성·품질"
+  },
+  {
+    "id": "green-intermediate-04",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Intermediate",
+    "num": 4,
+    "title": "수확 후 선별과 펄핑 공정"
+  },
+  {
+    "id": "green-intermediate-05",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Intermediate",
+    "num": 5,
+    "title": "발효 미생물과 대사 환경"
+  },
+  {
+    "id": "green-intermediate-06",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Intermediate",
+    "num": 6,
+    "title": "건조 속도와 수분 이동"
+  },
+  {
+    "id": "green-intermediate-07",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Intermediate",
+    "num": 7,
+    "title": "수분 함량과 수분활성도"
+  },
+  {
+    "id": "green-intermediate-08",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Intermediate",
+    "num": 8,
+    "title": "생두 물리적 특성과 밀도"
+  },
+  {
+    "id": "green-intermediate-09",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Intermediate",
+    "num": 9,
+    "title": "결점 분류·샘플링·등급 평가"
+  },
+  {
+    "id": "green-intermediate-10",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Intermediate",
+    "num": 10,
+    "title": "생두 품질 사례 비교"
+  },
+  {
+    "id": "green-professional-01",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Professional",
+    "num": 1,
+    "title": "생산 시스템과 품질 리스크 분석"
+  },
+  {
+    "id": "green-professional-02",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Professional",
+    "num": 2,
+    "title": "산지·품종 정보의 검증과 한계"
+  },
+  {
+    "id": "green-professional-03",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Professional",
+    "num": 3,
+    "title": "발효 공정의 변수와 품질 관리"
+  },
+  {
+    "id": "green-professional-04",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Professional",
+    "num": 4,
+    "title": "건조·저장 공정의 품질 안정성"
+  },
+  {
+    "id": "green-professional-05",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Professional",
+    "num": 5,
+    "title": "생두 분석과 샘플링 설계"
+  },
+  {
+    "id": "green-professional-06",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Professional",
+    "num": 6,
+    "title": "결점·물성 데이터의 통합 평가"
+  },
+  {
+    "id": "green-professional-07",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Professional",
+    "num": 7,
+    "title": "공급사·생산자 품질 체계 평가"
+  },
+  {
+    "id": "green-professional-08",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Professional",
+    "num": 8,
+    "title": "로트 추적성과 구매 의사결정"
+  },
+  {
+    "id": "green-professional-09",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Professional",
+    "num": 9,
+    "title": "생산 지속가능성의 근거 평가"
+  },
+  {
+    "id": "green-professional-10",
+    "subject": "green",
+    "subjectName": "Green Coffee",
+    "subjectDesc": "커피 식물·생산·가공·생두 품질",
+    "level": "Professional",
+    "num": 10,
+    "title": "생두 품질 사례 연구 프로젝트"
+  },
+  {
+    "id": "roasting-foundation-01",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Foundation",
+    "num": 1,
+    "title": "로스팅의 목적과 공정 개요"
+  },
+  {
+    "id": "roasting-foundation-02",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Foundation",
+    "num": 2,
+    "title": "로스터 구조와 주요 구성 요소"
+  },
+  {
+    "id": "roasting-foundation-03",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Foundation",
+    "num": 3,
+    "title": "생두의 열적 변화"
+  },
+  {
+    "id": "roasting-foundation-04",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Foundation",
+    "num": 4,
+    "title": "전도·대류·복사 열전달"
+  },
+  {
+    "id": "roasting-foundation-05",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Foundation",
+    "num": 5,
+    "title": "수분 증발과 원두 내부 변화"
+  },
+  {
+    "id": "roasting-foundation-06",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Foundation",
+    "num": 6,
+    "title": "로스팅 단계와 관찰 지표"
+  },
+  {
+    "id": "roasting-foundation-07",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Foundation",
+    "num": 7,
+    "title": "색도·질량 손실과 기본 기록"
+  },
+  {
+    "id": "roasting-foundation-08",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Foundation",
+    "num": 8,
+    "title": "향미 형성과 주요 반응의 개요"
+  },
+  {
+    "id": "roasting-foundation-09",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Foundation",
+    "num": 9,
+    "title": "로스팅 결점의 기초 이해"
+  },
+  {
+    "id": "roasting-foundation-10",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Foundation",
+    "num": 10,
+    "title": "로스팅 프로파일 기록과 비교"
+  },
+  {
+    "id": "roasting-intermediate-01",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Intermediate",
+    "num": 1,
+    "title": "원두 내부 열 이동과 온도 차이"
+  },
+  {
+    "id": "roasting-intermediate-02",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Intermediate",
+    "num": 2,
+    "title": "열용량·열전도와 수분 이동"
+  },
+  {
+    "id": "roasting-intermediate-03",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Intermediate",
+    "num": 3,
+    "title": "마이야르 반응과 향기 전구체"
+  },
+  {
+    "id": "roasting-intermediate-04",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Intermediate",
+    "num": 4,
+    "title": "스트레커 분해와 향미 형성"
+  },
+  {
+    "id": "roasting-intermediate-05",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Intermediate",
+    "num": 5,
+    "title": "당류 열분해와 갈변 반응"
+  },
+  {
+    "id": "roasting-intermediate-06",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Intermediate",
+    "num": 6,
+    "title": "가스 생성·팽창과 구조 변화"
+  },
+  {
+    "id": "roasting-intermediate-07",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Intermediate",
+    "num": 7,
+    "title": "RoR과 프로파일 해석"
+  },
+  {
+    "id": "roasting-intermediate-08",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Intermediate",
+    "num": 8,
+    "title": "열 투입·배기·환경 변수의 영향"
+  },
+  {
+    "id": "roasting-intermediate-09",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Intermediate",
+    "num": 9,
+    "title": "로스팅 결점의 원인 분석"
+  },
+  {
+    "id": "roasting-intermediate-10",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Intermediate",
+    "num": 10,
+    "title": "프로파일 비교와 반복성 평가"
+  },
+  {
+    "id": "roasting-professional-01",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Professional",
+    "num": 1,
+    "title": "로스팅 공정의 에너지·물질 흐름"
+  },
+  {
+    "id": "roasting-professional-02",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Professional",
+    "num": 2,
+    "title": "열응답과 로스터 시스템 특성"
+  },
+  {
+    "id": "roasting-professional-03",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Professional",
+    "num": 3,
+    "title": "반응속도 개념과 적용 한계"
+  },
+  {
+    "id": "roasting-professional-04",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Professional",
+    "num": 4,
+    "title": "프로파일 설계와 품질 목표 연결"
+  },
+  {
+    "id": "roasting-professional-05",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Professional",
+    "num": 5,
+    "title": "원두 내부 변화와 공정 제어"
+  },
+  {
+    "id": "roasting-professional-06",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Professional",
+    "num": 6,
+    "title": "배치 간 편차와 품질관리"
+  },
+  {
+    "id": "roasting-professional-07",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Professional",
+    "num": 7,
+    "title": "색도·질량·센서리 데이터 통합"
+  },
+  {
+    "id": "roasting-professional-08",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Professional",
+    "num": 8,
+    "title": "로스터 검증과 측정 신뢰도"
+  },
+  {
+    "id": "roasting-professional-09",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Professional",
+    "num": 9,
+    "title": "생산 규모 확대와 공정 재현성"
+  },
+  {
+    "id": "roasting-professional-10",
+    "subject": "roasting",
+    "subjectName": "Roasting",
+    "subjectDesc": "열전달·열화학 반응·프로파일과 로스팅 품질",
+    "level": "Professional",
+    "num": 10,
+    "title": "전문 로스팅 사례 연구 프로젝트"
+  },
+  {
+    "id": "sensory-foundation-01",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Foundation",
+    "num": 1,
+    "title": "커피 센서리 평가의 목적"
+  },
+  {
+    "id": "sensory-foundation-02",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Foundation",
+    "num": 2,
+    "title": "미각·후각·촉각의 기본"
+  },
+  {
+    "id": "sensory-foundation-03",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Foundation",
+    "num": 3,
+    "title": "기본 맛과 감각 특성"
+  },
+  {
+    "id": "sensory-foundation-04",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Foundation",
+    "num": 4,
+    "title": "향과 향미의 구분"
+  },
+  {
+    "id": "sensory-foundation-05",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Foundation",
+    "num": 5,
+    "title": "산미·단맛·쓴맛·질감의 관찰"
+  },
+  {
+    "id": "sensory-foundation-06",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Foundation",
+    "num": 6,
+    "title": "커핑 환경과 표준 절차"
+  },
+  {
+    "id": "sensory-foundation-07",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Foundation",
+    "num": 7,
+    "title": "향미 언어와 묘사 훈련"
+  },
+  {
+    "id": "sensory-foundation-08",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Foundation",
+    "num": 8,
+    "title": "감각 편향과 평가 오류"
+  },
+  {
+    "id": "sensory-foundation-09",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Foundation",
+    "num": 9,
+    "title": "커피 비교 평가의 기초"
+  },
+  {
+    "id": "sensory-foundation-10",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Foundation",
+    "num": 10,
+    "title": "센서리 기록과 결과 정리"
+  },
+  {
+    "id": "sensory-intermediate-01",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Intermediate",
+    "num": 1,
+    "title": "감각 수용과 지각의 과정"
+  },
+  {
+    "id": "sensory-intermediate-02",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Intermediate",
+    "num": 2,
+    "title": "검출 역치·인지 역치·차이 역치"
+  },
+  {
+    "id": "sensory-intermediate-03",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Intermediate",
+    "num": 3,
+    "title": "후각과 향기 인식의 상호작용"
+  },
+  {
+    "id": "sensory-intermediate-04",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Intermediate",
+    "num": 4,
+    "title": "삼각검사와 차이 평가"
+  },
+  {
+    "id": "sensory-intermediate-05",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Intermediate",
+    "num": 5,
+    "title": "묘사 분석과 속성 정의"
+  },
+  {
+    "id": "sensory-intermediate-06",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Intermediate",
+    "num": 6,
+    "title": "강도 척도와 평가 일관성"
+  },
+  {
+    "id": "sensory-intermediate-07",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Intermediate",
+    "num": 7,
+    "title": "패널 훈련과 기준 시료"
+  },
+  {
+    "id": "sensory-intermediate-08",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Intermediate",
+    "num": 8,
+    "title": "반복 평가와 재현성"
+  },
+  {
+    "id": "sensory-intermediate-09",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Intermediate",
+    "num": 9,
+    "title": "감각 결과와 추출 변수 연결"
+  },
+  {
+    "id": "sensory-intermediate-10",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Intermediate",
+    "num": 10,
+    "title": "센서리 데이터 해석 실습"
+  },
+  {
+    "id": "sensory-professional-01",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Professional",
+    "num": 1,
+    "title": "관능평가 프로그램 설계"
+  },
+  {
+    "id": "sensory-professional-02",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Professional",
+    "num": 2,
+    "title": "패널 선정·훈련·교정 체계"
+  },
+  {
+    "id": "sensory-professional-03",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Professional",
+    "num": 3,
+    "title": "평가 프로토콜과 시료 제시 설계"
+  },
+  {
+    "id": "sensory-professional-04",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Professional",
+    "num": 4,
+    "title": "척도·편향·평가자 효과 분석"
+  },
+  {
+    "id": "sensory-professional-05",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Professional",
+    "num": 5,
+    "title": "반복성과 재현성 검증"
+  },
+  {
+    "id": "sensory-professional-06",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Professional",
+    "num": 6,
+    "title": "기초 통계와 결과 해석"
+  },
+  {
+    "id": "sensory-professional-07",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Professional",
+    "num": 7,
+    "title": "감각 데이터의 시각화와 보고"
+  },
+  {
+    "id": "sensory-professional-08",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Professional",
+    "num": 8,
+    "title": "기기 분석과 관능 결과 통합"
+  },
+  {
+    "id": "sensory-professional-09",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Professional",
+    "num": 9,
+    "title": "품질 평가 체계의 적용과 한계"
+  },
+  {
+    "id": "sensory-professional-10",
+    "subject": "sensory",
+    "subjectName": "Sensory Skills",
+    "subjectDesc": "감각 생리·관능평가·분석과 품질 언어",
+    "level": "Professional",
+    "num": 10,
+    "title": "전문 센서리 사례 연구 프로젝트"
+  }
+]
