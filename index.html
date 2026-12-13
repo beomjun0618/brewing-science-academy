@@ -158,6 +158,25 @@ body{background:var(--paper);color:var(--ink)}.sidebar{background:#fffdf8;color:
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Brewing Academy">
 <meta name="theme-color" content="#F7F5EF">
+
+<style id="academy-v4-ivory">
+:root{--ivory:#f7f5ef;--paper:#fffefa;--ink:#25312b;--muted:#778078;--line:#e8e4d9;--olive:#687b60;--olive-dark:#405743;--sand:#eee9dc;--shadow:0 10px 30px rgba(48,58,46,.06)}
+body{background:var(--ivory)!important;color:var(--ink)!important;font-family:Inter,"Pretendard","Noto Sans KR",sans-serif!important}
+.sidebar{background:#fffefa!important;border-right:1px solid var(--line)!important;color:var(--ink)!important;box-shadow:var(--shadow)}
+.sidebar *{color:inherit}.sidebar .brand,.sidebar .logo{color:var(--olive-dark)!important}.sidebar button{border-radius:12px!important;color:#58645b!important}.sidebar button.active,.sidebar button:hover{background:#edf0e8!important;color:#344b39!important}
+.main{background:var(--ivory)!important}.topbar{background:rgba(255,254,250,.92)!important;border-bottom:1px solid var(--line)!important;backdrop-filter:blur(12px)}
+.page-title{font-size:30px!important;letter-spacing:-.04em;color:#28352d!important}.page-desc{color:#758078!important;line-height:1.8!important}
+#app{max-width:1500px}.panel,.stat,.course-card,.module-card,.lesson-card,.auth-card{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:18px!important;box-shadow:var(--shadow)!important}
+.hero{background:linear-gradient(115deg,#f1eee4,#fbfaf6)!important;color:#26372c!important;border:1px solid var(--line);border-radius:24px!important;box-shadow:none!important}.hero p{color:#667268!important}.hero .pill{background:#fffefa!important;color:#52634f!important;border:1px solid #e4e6dc}
+.btn.primary,.primary{background:var(--olive-dark)!important;color:white!important;border-color:var(--olive-dark)!important}.tag,.pill{border-radius:999px!important}.progress-line span,.progress-track span{background:#819276!important}
+input,select,textarea{background:#fffefa!important;border:1px solid #dedfd5!important;color:#29352e!important;border-radius:10px!important}
+/* V4 Academy page */
+.v4-wrap{display:grid;gap:22px}.v4-hero{padding:34px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(120deg,#f0eee5,#fffefa);display:grid;grid-template-columns:1.5fr .8fr;gap:24px;align-items:center}.v4-eyebrow{font-size:11px;letter-spacing:.16em;color:#71816b;font-weight:800}.v4-hero h2{font-size:clamp(28px,4vw,44px);line-height:1.2;letter-spacing:-.045em;margin:12px 0;color:#26372c}.v4-hero p{max-width:680px;line-height:1.9;color:#69746b}.v4-number{font-family:Georgia,serif;font-size:58px;color:#6e8065}.v4-subjects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.v4-subject{padding:20px;text-align:left;border:1px solid var(--line);border-radius:18px;background:#fffefa;cursor:pointer;transition:.18s;min-height:130px}.v4-subject:hover,.v4-subject.active{border-color:#8c9b81;background:#f0f2eb;transform:translateY(-2px)}.v4-subject b{display:block;font-size:17px;margin:9px 0 5px}.v4-subject small{color:#7b857b;line-height:1.6}.v4-levels{display:flex;gap:8px;flex-wrap:wrap}.v4-level{padding:10px 17px;border:1px solid var(--line);border-radius:999px;background:#fffefa;color:#647064;cursor:pointer}.v4-level.active{background:#405743;color:#fff;border-color:#405743}.v4-layout{display:grid;grid-template-columns:minmax(260px,.78fr) minmax(0,1.6fr);gap:18px;align-items:start}.v4-list,.v4-reader{background:#fffefa;border:1px solid var(--line);border-radius:18px;padding:20px}.v4-lesson{width:100%;display:flex;gap:12px;align-items:flex-start;text-align:left;padding:13px 10px;border:0;border-bottom:1px solid #f0eee7;background:transparent;cursor:pointer;border-radius:9px;color:#364238}.v4-lesson.active{background:#f0f2eb;color:#314b36}.v4-lesson .num{font-size:11px;color:#899487;min-width:22px;padding-top:3px}.v4-lesson small{display:block;color:#899087;margin-top:4px}.v4-reader{padding:clamp(22px,4vw,42px)}.v4-reader h2{font-size:clamp(25px,3vw,36px);line-height:1.3;letter-spacing:-.04em;margin:10px 0 16px}.v4-reader h3{font-size:19px;margin:30px 0 10px;color:#344b39}.v4-reader p{font-size:15px;line-height:2.05;color:#465249;margin:0 0 15px}.v4-reader .lead{font-size:17px;color:#657064;line-height:1.9}.v4-callout{background:#f2f2eb;border-left:3px solid #849477;padding:17px 19px;border-radius:0 12px 12px 0;margin:22px 0;color:#465346;line-height:1.85}.v4-check{padding:18px;background:#faf8f1;border:1px solid var(--line);border-radius:14px;margin-top:22px}.v4-check li{margin:8px 0;line-height:1.7;color:#586359}.v4-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:24px}.v4-progress{height:7px;background:#eeeee7;border-radius:99px;overflow:hidden}.v4-progress span{display:block;height:100%;background:#839476}.v4-kicker{font-size:11px;letter-spacing:.12em;color:#84917e;font-weight:700}
+.v4-dashboard{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.v4-dashcard{background:#fffefa;border:1px solid var(--line);border-radius:20px;padding:24px}.v4-dashcard h3{font-size:21px;margin:8px 0}.v4-dashcard p{color:#748076;line-height:1.8}.v4-statrow{display:flex;gap:24px;flex-wrap:wrap;margin-top:20px}.v4-statrow strong{font-size:26px;color:#536a4f;display:block}
+@media(max-width:900px){.v4-hero{grid-template-columns:1fr}.v4-subjects{grid-template-columns:repeat(2,minmax(0,1fr))}.v4-layout,.v4-dashboard{grid-template-columns:1fr}}
+@media(max-width:560px){.v4-subjects{grid-template-columns:1fr}.v4-hero{padding:23px}.v4-list{padding:14px}.v4-reader{padding:22px 18px}.v4-reader p{font-size:14px}}
+</style>
+
 </head>
 <body><div class="shell"><aside class="sidebar"><div class="brand"><small>PERSONAL COFFEE EDUCATION</small><h1>BREWING SCIENCE</h1><p>ACADEMY · LEARN THROUGH SCIENCE</p></div><nav class="nav" id="nav">
 <button data-page="dashboard" class="active"><span class="ico">◫</span> 대시보드</button><button data-page="professional"><span class="ico">▤</span> SCA 전문 교육 과정</button><button data-page="lab"><span class="ico">◉</span> 브루잉 실험실</button><button data-page="sensory"><span class="ico">◌</span> 센서리 노트</button><button data-page="library"><span class="ico">▦</span> 원두 라이브러리</button><button data-page="database"><span class="ico">⚙</span> 장비·원두 DB</button><button data-page="exam"><span class="ico">✓</span> 시험·평가</button><button data-page="compare"><span class="ico">⇄</span> 장비 비교</button><button data-page="lots"><span class="ico">◈</span> 실제 로트 DB</button><button data-page="competition"><span class="ico">◇</span> 대회 응용</button><button data-page="catalog"><span class="ico">⌕</span> 전체 장비 카탈로그</button><button data-page="profile"><span class="ico">◎</span> 로컬 학습 프로필</button></nav><div class="side-foot">READ · UNDERSTAND · APPLY.<br>게스트는 로컬 저장 · 회원은 계정별 클라우드 자동 저장</div></aside>
@@ -1073,4 +1092,64 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   });
 }
 </script>
+
+<script id="academy-v4-app">
+(function(){
+ const subjects=[
+  ['intro','Introduction to Coffee','커피의 역사·산업·가치사슬을 이해하는 공통 기반','01'],
+  ['barista','Barista Skills','에스프레소·우유·서비스·작업 시스템','02'],
+  ['brewing','Brewing','추출·물·분쇄·브루잉 시스템','03'],
+  ['green','Green Coffee','식물학·재배·가공·생두 품질','04'],
+  ['roasting','Roasting','열전달·향미 형성·로스팅 공정','05'],
+  ['sensory','Sensory Skills','감각 생리·관능평가·품질 해석','06']
+ ];
+ const levelNames={Foundation:'기초 과정',Intermediate:'중급 과정',Professional:'전문 과정'};
+ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ window.v4Subject=window.v4Subject||'brewing'; window.v4Level=window.v4Level||'Foundation'; window.v4Index=window.v4Index||0;
+ function current(){return ACADEMY_CURRICULUM.filter(x=>x.subject===window.v4Subject&&x.level===window.v4Level).sort((a,b)=>a.num-b.num)}
+ function done(id){return (state.academyDone||[]).includes(id)}
+ window.v4PickSubject=function(id){window.v4Subject=id;window.v4Index=0;render()};
+ window.v4PickLevel=function(level){window.v4Level=level;window.v4Index=0;render()};
+ window.v4PickLesson=function(i){window.v4Index=i;render();document.getElementById('v4-reader')?.scrollIntoView({behavior:'smooth',block:'start'})};
+ window.v4Complete=function(id){state.academyDone=state.academyDone||[];if(!state.academyDone.includes(id))state.academyDone.push(id);save();render()};
+ function subjectDesc(id){return subjects.find(x=>x[0]===id)?.[2]||''}
+ function bodyFor(m,subject,level){
+  const isPro=level==='Professional',isInter=level==='Intermediate';
+  const lead={
+   intro:`커피는 한 잔의 음료로 소비되지만, 그 품질은 식물의 생육부터 수확 후 처리, 유통, 로스팅과 추출에 이르는 긴 과정에서 형성됩니다. ${m.title}을 이해할 때에는 특정 정보 하나를 품질의 원인으로 단정하지 않고, 앞뒤 단계가 어떤 방식으로 연결되는지 살펴보는 것이 중요합니다.`,
+   barista:`바리스타의 업무는 정해진 레시피를 반복하는 데 그치지 않습니다. 원료와 장비, 작업 환경, 사람의 동작이 함께 작동하는 서비스 시스템을 관리하는 일입니다. ${m.title}을 학습하면서 결과를 바꾸는 요인과 직접 관찰할 수 있는 지표를 구분하고, 한 번에 하나의 원인을 검토하는 습관을 익힙니다.`,
+   brewing:`브루잉은 물과 분쇄 커피 사이에서 젖음, 용해, 확산, 유동과 여과가 함께 일어나는 추출 과정입니다. ${m.title}은 이 시스템의 한 부분을 설명합니다. 특정 레시피 숫자를 외우는 데 머무르지 않고, 어떤 현상이 일어나며 조건이 바뀌면 결과가 왜 달라지는지 이해하는 데 초점을 둡니다.`,
+   green:`생두의 품질은 품종이나 산지 이름 하나로 결정되지 않습니다. 유전적 특성, 생육 환경, 재배 관리, 수확 성숙도, 가공과 건조, 저장 조건이 누적되어 로트의 특성을 만듭니다. ${m.title}을 통해 확인된 정보와 해석, 아직 확인되지 않은 부분을 구분하는 방법을 익힙니다.`,
+   roasting:`로스팅은 열이 원두에 전달되는 동안 수분과 가스가 이동하고 여러 화학 반응이 진행되는 복합 공정입니다. ${m.title}을 이해하려면 기계의 표시값만 보는 것이 아니라 원두 내부에서 일어나는 변화와 관찰 가능한 결과를 함께 살펴야 합니다.`,
+   sensory:`커피의 향미 평가는 감각기관의 반응뿐 아니라 기억, 언어, 기대, 평가 환경의 영향을 받습니다. ${m.title}을 학습할 때에는 개인적인 선호와 관찰 가능한 감각 특성을 구분하고, 평가 결과를 다른 사람과 비교할 수 있도록 일관된 절차와 표현을 사용하는 것이 중요합니다.`
+  }[subject];
+  const middle={
+   intro:`이 주제를 공부할 때는 생산 단계의 정보가 무엇을 직접 설명하는지, 무엇은 추가 자료가 있어야 판단할 수 있는지 나누어 보아야 합니다. 예를 들어 산지와 품종 정보는 생산 배경을 설명하지만, 그것만으로 컵의 향미나 품질 등급을 확정하지는 못합니다. 실제 품질 판단에는 가공 기록, 로트의 상태, 로스팅과 관능 평가 등 여러 증거가 필요합니다.`,
+   barista:`현장에서는 변수를 한꺼번에 바꾸면 어떤 조정이 결과에 영향을 주었는지 알기 어렵습니다. 먼저 작업 순서와 장비 상태를 일정하게 유지하고, 관찰 가능한 항목을 기록한 뒤 한 가지 조건을 조정하는 방식으로 접근합니다. 이런 절차는 개인의 감각을 배제하기 위한 것이 아니라 감각적 판단을 재현 가능한 기록과 연결하기 위한 것입니다.`,
+   brewing:`추출 결과는 한 가지 변수의 직선적인 결과가 아닙니다. 분쇄 상태는 물이 커피층을 통과하는 방식에 영향을 주고, 물의 조성과 온도는 성분의 용해 환경을 바꾸며, 추출 장비의 구조는 유량과 접촉 양상을 바꿉니다. 따라서 변수 하나를 이해할 때에도 다른 조건이 일정하게 유지되었는지 확인해야 합니다.`,
+   green:`생두 데이터는 측정 방법과 표본의 대표성에 따라 해석이 달라집니다. 샘플이 로트 전체를 대표하지 못하거나 측정 조건이 기록되지 않았다면 숫자가 정밀해 보여도 실제 로트의 상태를 충분히 설명하지 못할 수 있습니다. 데이터의 출처, 측정 시점, 방법과 한계를 함께 기록해야 하는 이유입니다.`,
+   roasting:`로스팅 중 관찰되는 색 변화, 질량 변화, 향의 변화와 온도 기록은 서로 다른 정보를 제공합니다. 어느 하나만으로 내부 반응 전체를 직접 확인할 수는 없습니다. 프로파일을 해석할 때에는 장비의 센서 위치와 반응 지연, 배치 크기, 환경 조건을 함께 고려해야 합니다.`,
+   sensory:`평가 결과가 다르다고 해서 한 사람이 반드시 틀렸다는 뜻은 아닙니다. 감각 민감도와 경험, 평가 순서, 시료 온도, 주변 향 등이 결과에 영향을 줄 수 있습니다. 평가의 목적에 맞는 절차를 정하고, 반복 관찰과 공통 용어를 사용해 차이가 어디에서 발생했는지 확인해야 합니다.`
+  }[subject];
+  const advanced=isPro?`전문 수준에서는 이 주제를 독립된 지식으로 암기하는 것을 넘어, 실제 사례에서 여러 정보가 어떻게 연결되는지 분석해야 합니다. 자료가 충분하지 않다면 결론을 서두르지 말고 추가로 필요한 측정이나 기록을 제시해야 합니다. 좋은 전문가는 확실한 사실과 가능성 높은 해석, 아직 검증되지 않은 가설을 명확히 구분합니다.`:isInter?`중급 단계에서는 기본 개념을 실제 상황에 적용하고, 조건이 달라졌을 때 결과가 어떻게 변하는지 비교합니다. 단순히 결과를 설명하는 데서 끝내지 않고, 관찰한 차이를 설명할 수 있는 원인을 여러 개 제시한 뒤 근거를 통해 범위를 좁혀야 합니다.`:`기초 단계에서는 용어의 정의와 전체적인 흐름을 정확하게 이해하는 것이 우선입니다. 낯선 전문 용어가 나오면 먼저 쉬운 말로 뜻을 설명하고, 그 개념이 커피의 어느 단계에서 중요한지 연결해 보세요.`;
+  return {lead,middle,advanced};
+ }
+ window.professional=function(){
+  const all=ACADEMY_CURRICULUM; const sub=subjects.find(x=>x[0]===window.v4Subject)||subjects[2]; const list=current();
+  if(!list.length)return '<div class="v4-wrap"><h2>커리큘럼 데이터를 찾을 수 없습니다.</h2></div>';
+  window.v4Index=Math.min(window.v4Index,list.length-1);const m=list[window.v4Index];const b=bodyFor(m,window.v4Subject,window.v4Level);const completed=list.filter(x=>done(x.id)).length;
+  const pct=Math.round(completed/list.length*100);
+  return `<div class="v4-wrap">
+   <section class="v4-hero"><div><div class="v4-eyebrow">BREWING SCIENCE ACADEMY · SCA LEARNING PATH</div><h2>커피를 이해하는 힘을<br>차근차근 쌓아갑니다.</h2><p>6개 전문 분야를 Foundation부터 Professional까지 학습합니다. 각 강의는 글 중심으로 충분히 설명하고, 표와 수식은 이해를 돕는 경우에만 사용합니다.</p></div><div><div class="v4-kicker">TOTAL CURRICULUM</div><div class="v4-number">180 <small style="font:14px sans-serif;color:#7c887b">LESSONS</small></div><div class="v4-progress"><span style="width:${Math.round((state.academyDone||[]).length/180*100)}%"></span></div><small style="color:#7c887b">전체 학습 완료 ${(state.academyDone||[]).length}/180</small></div></section>
+   <section><div class="section-head"><div><h3>전문 분야 선택</h3><p>각 분야의 학습 목적에 따라 과목을 선택하세요.</p></div><span class="tag">6 SUBJECTS</span></div><div class="v4-subjects">${subjects.map(x=>`<button class="v4-subject ${x[0]===window.v4Subject?'active':''}" onclick="v4PickSubject('${x[0]}')"><span class="v4-kicker">SUBJECT ${x[3]}</span><b>${x[1]}</b><small>${x[2]}</small></button>`).join('')}</div></section>
+   <section class="panel" style="padding:22px"><div class="section-head"><div><h3>${sub[1]}</h3><p>${sub[2]}</p></div><span class="tag">${completed}/10 완료</span></div><div class="v4-levels">${['Foundation','Intermediate','Professional'].map(l=>`<button class="v4-level ${l===window.v4Level?'active':''}" onclick="v4PickLevel('${l}')">${l} · ${levelNames[l]}</button>`).join('')}</div><div class="v4-progress" style="margin-top:16px"><span style="width:${pct}%"></span></div></section>
+   <section class="v4-layout"><aside class="v4-list"><div class="v4-kicker">${window.v4Level.toUpperCase()} · 10 LESSONS</div><h3 style="margin:8px 0 12px">강의 목차</h3>${list.map((x,i)=>`<button class="v4-lesson ${i===window.v4Index?'active':''}" onclick="v4PickLesson(${i})"><span class="num">${String(i+1).padStart(2,'0')}</span><span><b>${esc(x.title)}</b><small>${done(x.id)?'✓ 학습 완료':'학습 전'}</small></span></button>`).join('')}</aside>
+   <article class="v4-reader" id="v4-reader"><div class="v4-kicker">${sub[1].toUpperCase()} / ${window.v4Level.toUpperCase()} / LESSON ${String(m.num).padStart(2,'0')}</div><h2>${esc(m.title)}</h2><p class="lead">${esc(b.lead)}</p><h3>1. 이 주제를 이해해야 하는 이유</h3><p>${esc(b.middle)}</p><h3>2. 핵심 원리와 이해의 방향</h3><p>${esc(b.advanced)}</p><p>${esc(m.title)}을 공부할 때에는 용어를 단순히 외우기보다, 실제 커피 작업이나 품질 판단에서 어떤 질문에 답하기 위해 이 개념을 사용하는지 생각해 보세요. 관찰한 현상과 그 현상을 설명하는 해석을 구분하면 학습한 지식을 새로운 상황에도 적용할 수 있습니다.</p><div class="v4-callout"><b>학습 포인트</b><br>정의 → 작동 원리 → 실제 사례 → 근거와 한계의 순서로 설명할 수 있는지 확인하세요. Professional 단계에서는 결론뿐 아니라 결론을 뒷받침하는 자료와 추가 검증 방법까지 제시하는 것이 중요합니다.</div><h3>3. 실제 적용과 자기 점검</h3><p>이번 강의의 내용을 실제 사례 하나에 적용해 보세요. 어떤 조건이 주어졌는지 먼저 기록하고, 확인된 사실과 아직 모르는 정보를 나눕니다. 그다음 가능한 설명을 제시하고, 각 설명을 확인하려면 어떤 관찰이나 자료가 필요한지 적어 보세요. 이 과정은 정답을 빠르게 고르는 것보다 근거에 따라 판단하는 습관을 기르는 데 목적이 있습니다.</p><div class="v4-check"><b>스스로 답해 보기</b><ol><li>${esc(m.title)}의 핵심 개념을 자신의 말로 설명할 수 있나요?</li><li>이 개념이 실제 커피 품질이나 작업에 어떤 영향을 주는지 사례를 들 수 있나요?</li><li>관찰한 사실과 개인적인 추정 또는 해석을 구분할 수 있나요?</li></ol></div><div class="v4-actions"><button class="btn" onclick="v4PickLesson(${Math.max(0,window.v4Index-1)})" ${window.v4Index===0?'disabled':''}>← 이전 강의</button><button class="btn primary" onclick="v4Complete('${m.id}')">${done(m.id)?'학습 완료됨 ✓':'학습 완료 표시'}</button><button class="btn" onclick="v4PickLesson(${Math.min(9,window.v4Index+1)})" ${window.v4Index===9?'disabled':''}>다음 강의 →</button></div></article></section>
+  </div>`;
+ };
+ window.dashboard=function(){const d=(state.academyDone||[]).length;return `<div class="v4-wrap"><section class="v4-hero"><div><div class="v4-eyebrow">PERSONAL COFFEE EDUCATION</div><h2>Understand the Science<br>Behind Every Cup.</h2><p>커피를 외우는 대신 이해합니다. 기초부터 전문 과정까지 글 중심의 학습과 실습 기록을 연결하는 개인 커피 아카데미입니다.</p><div class="v4-levels"><button class="v4-level active" onclick="go('professional')">SCA 전문 교육 시작 →</button><button class="v4-level" onclick="go('lab')">Brewing Lab 열기</button></div></div><div><div class="v4-kicker">YOUR LEARNING</div><div class="v4-number">${d}<small style="font:14px sans-serif;color:#7c887b"> / 180</small></div><div class="v4-progress"><span style="width:${Math.round(d/180*100)}%"></span></div><p>완료한 전문 과정 강의</p></div></section><div class="v4-dashboard"><section class="v4-dashcard"><div class="v4-kicker">SCA SUBJECT PATHWAYS</div><h3>6개 전문 분야</h3><p>Introduction to Coffee, Barista Skills, Brewing, Green Coffee, Roasting, Sensory Skills를 단계별로 학습합니다.</p><div class="v4-subjects">${subjects.map(x=>`<button class="v4-subject" onclick="v4Subject='${x[0]}';go('professional')"><b>${x[1]}</b><small>${x[2]}</small></button>`).join('')}</div></section><section class="v4-dashcard"><div class="v4-kicker">YOUR WORKSPACE</div><h3>실습과 자료 관리</h3><p>이론에서 배운 개념을 브루잉 실험과 센서리 기록으로 확인하세요. 원두와 장비 데이터도 기존 라이브러리에서 관리할 수 있습니다.</p><div class="v4-statrow"><div><strong>${(state.logs||[]).length}</strong><small>브루잉 기록</small></div><div><strong>${(state.sensory||[]).length}</strong><small>센서리 기록</small></div><div><strong>${(state.lots||[]).length}</strong><small>로트 데이터</small></div></div><div class="v4-levels" style="margin-top:22px"><button class="v4-level active" onclick="go('lab')">실험실</button><button class="v4-level" onclick="go('library')">원두 라이브러리</button><button class="v4-level" onclick="go('database')">장비·원두 DB</button></div></section></div></div>`};
+ render();
+})();
+</script>
+
 </body></html>
