@@ -1,5 +1,5 @@
-const CACHE_NAME = 'brewing-academy-v5-20261213';
-const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png', './icon-192.png', './icon-512.png', './icon-512-maskable.png'];
+const CACHE_NAME = 'brewing-academy-v7-20261213-editorial';
+const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './assets/hero-pour-over.png', './assets/brewing-detail.jpg', './assets/coffee-atmosphere.jpg', './assets/coffee-beans-detail.jpg'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
 });
