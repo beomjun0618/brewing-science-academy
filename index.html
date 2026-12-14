@@ -1077,7 +1077,7 @@ function dashboard(){
 function lab(){return `<div class="lab-intro"><div><span class="eyebrow">BREWING · SENSORY · EXPERIMENT</span><h2 class="page-title">브루잉·센서리 실험실</h2><p class="page-desc">한 번의 추출을 설계하고, 관찰하고, 기록하고, 다음 실험으로 연결합니다.</p></div><div class="lab-photo" role="img" aria-label="드리퍼로 커피를 추출하는 장면"></div></div><div class="lab-tabs"><span>01 · 추출 조건</span><span>02 · 감각 평가</span><span>03 · 결과 해석</span></div><div class="merged-lab-grid"><section>${labOriginal()}</section><section>${sensoryOriginal()}</section></div>`}
 function beanbase(){return `<div class="beanbase-intro"><span class="eyebrow">COFFEE ORIGIN · PRODUCER · LOT TRACEABILITY</span><h2 class="page-title">원두·로트 데이터베이스</h2><p class="page-desc">원두의 일반 정보와 실제 구매한 개별 로트 정보를 한곳에서 관리합니다. 확인되지 않은 정보는 추정하지 않고 출처를 함께 보관합니다.</p></div><div class="beanbase-grid"><section>${libraryOriginal()}</section><section>${lotsOriginal()}</section></div>`}
 function render(){
- const registry={dashboard,theory,lab,sensory,library,beanbase,database,exam,compare,lots,professional,catalog:equipmentCatalogPage,profile:profilePage};
+ const registry={dashboard,theory,lab,sensory:lab,library:beanbase,beanbase,database,exam,compare,lots:beanbase,professional,catalog:equipmentCatalogPage,profile:profilePage};
  let html=(registry[page]||dashboard)();document.getElementById('app').innerHTML=html;bindForms();
  const p=localProfiles.find(x=>x.id===activeProfileId);const label=document.querySelector('.top-right span');if(label)label.textContent='LOCAL · '+(p?.name||'LEARNER');
  const avatar=document.querySelector('.top-right .avatar');if(avatar)avatar.textContent=(p?.name||'L').slice(0,1);
